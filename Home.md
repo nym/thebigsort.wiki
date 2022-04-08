@@ -19,6 +19,8 @@ HDMI to FFC adaptors for shielded umblicle for vision
 
 ## Vacuum
 - Micro Air Pump S63704PS DC 12 V
+  24v Alternative: https://www.aliexpress.com/item/1005003983549314.html?spm=a2g0o.productlist.0.0.529d1406f3i8Fe&algo_pvid=37c9fdc7-e1ff-449f-a58e-8220261d7934&algo_exp_id=37c9fdc7-e1ff-449f-a58e-8220261d7934-5&pdp_ext_f=%7B%22sku_id%22%3A%2212000027638276930%22%7D&pdp_pi=-1%3B9.0%3B-1%3B10.45%40salePrice%3BUSD%3Bsearch-mainSearch
+
 - Solenoid valve (?)
 - Substitute Pnumatic side intake vacuum suction cup PAT-8   https://www.aliexpress.com/item/1005002247587584.html?srcSns=sns_Copy&spreadType=socialShare&bizType=ProductDetail&social_params=20519628201&aff_fcid=0a6a467ee6a44ea28c497ce861ec215d-1649445378891-07656-_mq3PegK&tt=MG&aff_fsk=_mq3PegK&aff_platform=default&sk=_mq3PegK&aff_trace_key=0a6a467ee6a44ea28c497ce861ec215d-1649445378891-07656-_mq3PegK&shareId=20519628201&businessType=ProductDetail&platform=AE&terminal_id=ca249d3e68b847dda0628f58b03e0094&afSmartRedirect=y
 
